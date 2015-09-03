@@ -32,4 +32,12 @@ Once you are logged in, you may use the "Logout" link to sign out.  Then you may
 
 ## Mark a Day as Un-doable
 
-Login as a specific employee.  Then click one of the support days for that employee.  You will be prompted to reschedule or leave the schedule as is.  Click Yes to adjust the schedule.  The scheduled support hero dates will automatically refresh.  If the conflict can not be accommodated you will receive a notice.
+Login as a specific employee. Then click one of the support days for that employee. The date you choose must not be in the past. You will be prompted to reschedule or leave the schedule as is.  Click Yes to adjust the schedule.  The scheduled support hero dates will automatically refresh.  If the conflict can not be accommodated you will receive a notice.
+
+## Request to Swap Days with Another Employee
+
+Login as a specific employee. Then click the support day that you would like to swap for. For example, if Bob is support hero for Thursday the 3rd, and he wants to swap with Tom who is scheduled for Friday the 4th, then Bob would click on the support hero entry for Tom on the 4th.  The date you choose must not be in the past.  You will be prompted to choose which date you would like to trade for.  Choose the date from the list of your scheduled dates.
+
+## Confirm a Swap Request
+
+Login as a specific employee. If someone has requested to swap with you, you will see a swap request entry on the schedule view.  Click on this calendar entry. You will be prompted to confirm or deny the request.
