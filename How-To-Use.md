@@ -32,4 +32,4 @@ Once you are logged in, you may use the "Logout" link to sign out.  Then you may
 
 ## Mark a Day as Un-doable
 
-Login as a specific employee.  Then click one of the support days for that employee.  You will be prompted to reschedule or leave the schedule as is.  Click Yes to adjust the schedule.  The scheduled support hero dates will automatically refresh.  If the conflict could not be accommodated you will receive a notice.
+Login as a specific employee.  Then click one of the support days for that employee.  You will be prompted to reschedule or leave the schedule as is.  Click Yes to adjust the schedule.  The scheduled support hero dates will automatically refresh.  If the conflict can not be accommodated you will receive a notice.
