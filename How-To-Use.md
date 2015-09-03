@@ -1,3 +1,9 @@
+## Demo Video
+
+[View Demo Video](https://vimeo.com/138163833)
+
+## Live App
+
 Visit
 
 https://support-hero-scheduler.herokuapp.com/
