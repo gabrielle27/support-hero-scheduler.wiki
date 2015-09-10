@@ -10,7 +10,7 @@ Represents a table containing employees.
 - name is required and must be unique
 - an employee may have many schedules (days they are on duty)
 - an employee may have many conflicts (days that are un-doable)
-- an employee man have many outgoing swap requests (dates they have requested to swap with another employee). 
+- an employee may have many outgoing swap requests (dates they have requested to swap with another employee). 
 - an employee may have many incoming swap requests (dates another employee has requested to swap with them)
 - outgoing and incoming swap requests are linked to employee through the schedule model.
 
