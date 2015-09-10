@@ -54,7 +54,7 @@ Designates California State Holidays
 
 ### Schedule
 
-The schedule model has an class method to allow creating schedules from a list.  
+The schedule model has a class method to allow creating schedules from a list.  
 
 ### Rescheduling 
 
