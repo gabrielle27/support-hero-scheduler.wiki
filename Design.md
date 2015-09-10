@@ -58,7 +58,7 @@ The schedule model has a class method to allow creating schedules from a list.
 
 ### Rescheduling 
 
-The schedule model has an class method to allow rescheduling around a conflict.  This uses the https://github.com/chikamichi/amb gem to implement a backtracking constraint satisfaction algorithm.  It attempts to create a list of associations from the employees and support dates such that no employees are scheduled to be support hero on a date that is un-doable. If no combination is found it returns a failing status.
+The schedule model has a class method to allow rescheduling around a conflict.  This uses the https://github.com/chikamichi/amb gem to implement a backtracking constraint satisfaction algorithm.  It attempts to create a list of associations from the employees and support dates such that no employees are scheduled to be support hero on a date that is un-doable. If no combination is found it returns a failing status.
 
 ## Swap Requests
 
