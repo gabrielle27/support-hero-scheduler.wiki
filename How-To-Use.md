@@ -4,9 +4,7 @@
 
 ## Live App
 
-Visit
-
-https://support-hero-scheduler.herokuapp.com/
+Visit https://support-hero-scheduler.herokuapp.com/
 
 The database is seeded with a sample schedule.  
 
