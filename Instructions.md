@@ -23,4 +23,5 @@ Users should be able to mark one of their days on duty as undoable
 ''Franky'', ''Sherry'', ''Matte'', ''Franky'', ''Franky'', ''Kevin'',
 ''Boris'', ''Franky'', ''Vicente'', ''Luis'', ''Eadon'', ''Boris'',
 ''Kevin'', ''Matte'', ''Jay'', ''James'', ''Kevin'', ''Sherry'',
-''Sherry'', ''Jack'', ''Sherry'', ''Jack'']```
+''Sherry'', ''Jack'', ''Sherry'', ''Jack'']
+```
